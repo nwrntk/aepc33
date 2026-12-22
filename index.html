@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AENC 33 | การประชุมวิชาการโครงงานวิศวกรรมเกษตรแห่งชาติ ครั้งที่ 33</title>
+  <meta name="description" content="การประชุมวิชาการโครงงานวิศวกรรมเกษตรแห่งชาติ ครั้งที่ 33 · AgriTech in Action: วิศวกรรมเกษตรสู่การใช้งานจริง · 17–19 กุมภาพันธ์ 2570 ณ คณะวิศวกรรมศาสตร์ สจล.">
+  <link rel="icon" type="image/png" href="images/apple-touch-icon.png">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anuphan:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== Header ===== -->
+  <header class="nav">
+    <div class="container nav__inner">
+      <a href="#top" class="logo">
+        <img class="logo__img" src="images/bae_logo.png" alt="Biosystems &amp; Agricultural Engineering, KMITL">
+        <span class="logo__text">AgriEng<br><small>Project Conference</small></span>
+      </a>
+      <input type="checkbox" id="nav-toggle" class="nav__toggle" aria-label="เปิดเมนู">
+      <label for="nav-toggle" class="nav__burger"><span></span></label>
+      <nav class="nav__links">
+        <a href="#about">เกี่ยวกับงาน</a>
+        <a href="#objectives">วัตถุประสงค์</a>
+        <a href="#schedule">กำหนดการ</a>
+        <a href="#venue">สถานที่</a>
+        <a href="#map">แผนที่</a>
+        <a class="btn btn--lime btn--sm" data-registration-link role="link" aria-disabled="true">ลงทะเบียน · เร็ว ๆ นี้</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===== Hero ===== -->
+  <section class="hero" id="top">
+    <img class="hero__image" src="images/DSC00059-1.jpg" alt="" fetchpriority="high">
+    <div class="container hero__inner">
+      <p class="eyebrow">The 33rd National Agricultural Engineering Project Conference 2027 · KMITL, Bangkok</p>
+      <h1 class="hero__title">
+        <span class="hl">AgriTech</span> in Action<br>
+        วิศวกรรมเกษตร<br>สู่การใช้งานจริง
+      </h1>
+      <p class="hero__sub">การประชุมวิชาการโครงงานวิศวกรรมเกษตรแห่งชาติ ครั้งที่ 33 ประจำปี พ.ศ. 2570<br>
+        <strong>เจ้าภาพ: สถาบันเทคโนโลยีพระจอมเกล้าเจ้าคุณทหารลาดกระบัง (KMITL)</strong><br>
+        โดย ภาควิชาวิศวกรรมระบบชีวภาพและเกษตร คณะวิศวกรรมศาสตร์</p>
+      <div class="hero__cta">
+        <a class="btn btn--lime" data-registration-link role="link" aria-disabled="true">ลงทะเบียน · เร็ว ๆ นี้</a>
+        <a href="#schedule" class="btn btn--ghost">ดูกำหนดการ →</a>
+      </div>
+
+      <div class="countdown" id="countdown" aria-live="polite">
+        <div><b data-u="d">--</b><span>วัน</span></div>
+        <div><b data-u="h">--</b><span>ชั่วโมง</span></div>
+        <div><b data-u="m">--</b><span>นาที</span></div>
+        <div><b data-u="s">--</b><span>วินาที</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Stats ===== -->
+  <section class="stats">
+    <div class="container stats__grid">
+      <div class="stat"><b>17–19</b><span>กุมภาพันธ์ 2570</span></div>
+      <div class="stat"><b>14</b><span>ผลงานภาคบรรยาย (Oral)</span></div>
+      <div class="stat"><b>28</b><span>ผลงานภาคนิทัศน์ (Poster)</span></div>
+      <div class="stat"><b>2</b><span>รอบการแข่งขันทักษะวิศวกรรมเกษตร</span></div>
+    </div>
+  </section>
+
+  <!-- ===== Marquee ===== -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span>Oral Session</span><i>✦</i><span>Poster Session</span><i>✦</i><span>Skill Competition</span><i>✦</i><span>Awards Ceremony</span><i>✦</i><span>Networking Dinner</span><i>✦</i><span>Capstone · OBE</span><i>✦</i>
+      <span>Oral Session</span><i>✦</i><span>Poster Session</span><i>✦</i><span>Skill Competition</span><i>✦</i><span>Awards Ceremony</span><i>✦</i><span>Networking Dinner</span><i>✦</i><span>Capstone · OBE</span><i>✦</i>
+    </div>
+  </div>
+
+  <!-- ===== (01) About ===== -->
+  <section class="section" id="about">
+    <div class="container split">
+      <div>
+        <p class="kicker">(01) หลักการและเหตุผล</p>
+        <h2 class="h2">เวทีระดับชาติ<br>ของนักศึกษาวิศวกรรมเกษตร</h2>
+      </div>
+      <div class="prose">
+        <p>ภาคการเกษตรของประเทศกำลังเผชิญความท้าทายด้านประสิทธิภาพการผลิต การเปลี่ยนแปลงสภาพภูมิอากาศ และความต้องการใช้ทรัพยากรอย่างคุ้มค่า การพัฒนาเทคโนโลยีและนวัตกรรมด้านวิศวกรรมเกษตรจึงมีบทบาทสำคัญในการยกระดับระบบการผลิตทางการเกษตรให้สามารถตอบสนองต่อสถานการณ์ดังกล่าวได้อย่างเป็นรูปธรรม โดยเฉพาะการนำองค์ความรู้ทางวิศวกรรมไปประยุกต์ใช้จริงในภาคสนามและภาคอุตสาหกรรมเกษตร</p>
+        <p>การผลิตบัณฑิตด้านวิศวกรรมเกษตรในปัจจุบันจึงจำเป็นต้องมุ่งเน้นการเรียนรู้เชิงปฏิบัติและการบูรณาการองค์ความรู้จากหลายศาสตร์ เพื่อให้นักศึกษาสามารถคิด วิเคราะห์ ออกแบบ และแก้ไขปัญหาทางวิศวกรรมจากสถานการณ์จริงได้อย่างเป็นระบบ โดยเฉพาะผ่านรายวิชาโครงงานวิศวกรรมเกษตร (Capstone Course) ซึ่งเป็นกลไกสำคัญในการพัฒนาสมรรถนะเชิงวิชาชีพของนักศึกษาตามแนวคิด Outcome-Based Education (OBE)</p>
+        <p>การประชุมวิชาการโครงงานวิศวกรรมเกษตรแห่งชาติ เป็นเวทีระดับชาติที่สนับสนุนกระบวนการเรียนรู้ดังกล่าวอย่างเป็นรูปธรรม โดยเปิดโอกาสให้นักศึกษาได้นำเสนอผลงานโครงงาน แลกเปลี่ยนองค์ความรู้ และแสดงศักยภาพผ่านการแข่งขันทักษะทางวิศวกรรมเกษตร ภายใต้การให้ข้อเสนอแนะจากคณะกรรมการผู้ทรงคุณวุฒิจากสถาบันต่าง ๆ ซึ่งช่วยยกระดับคุณภาพโครงงานและเสริมสร้างประสบการณ์การเรียนรู้ที่เชื่อมโยงกับการใช้งานจริง</p>
+        <p>ในการนี้ ภาควิชาวิศวกรรมระบบชีวภาพและเกษตร คณะวิศวกรรมศาสตร์ สถาบันเทคโนโลยีพระจอมเกล้าเจ้าคุณทหารลาดกระบัง ได้รับเกียรติให้เป็นเจ้าภาพจัดการประชุมวิชาการโครงงานวิศวกรรมเกษตรแห่งชาติ ครั้งที่ 33 ประจำปี พ.ศ. 2570 (The 33rd National Agricultural Engineering Project Conference 2027) ภายใต้แนวคิด <strong>“AgriTech in Action: วิศวกรรมเกษตรสู่การใช้งานจริง”</strong> โดยมุ่งเน้นการผลักดันโครงงานและนวัตกรรมของนักศึกษาให้สามารถนำไปประยุกต์ใช้ได้จริงในภาคการเกษตร อันจะช่วยเสริมสร้างสมรรถนะของบัณฑิต สร้างเครือข่ายความร่วมมือทางวิชาการระดับชาติ และสนับสนุนการพัฒนาภาคการเกษตรของประเทศอย่างยั่งยืน</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== (02) Objectives ===== -->
+  <section class="section section--soft" id="objectives">
+    <div class="container">
+      <p class="kicker">(02) วัตถุประสงค์ของโครงการ</p>
+      <h2 class="h2">ห้าเป้าหมาย<br>ของการประชุมครั้งนี้</h2>
+      <div class="cards">
+        <article class="card"><span class="card__no">01</span><h3>สื่อสารเชิงวิชาการ</h3><p>เพื่อพัฒนาสมรรถนะการนำเสนอผลงานและการสื่อสารเชิงวิชาการของนักศึกษาวิศวกรรมเกษตรในระดับชาติ</p></article>
+        <article class="card"><span class="card__no">02</span><h3>แลกเปลี่ยนองค์ความรู้</h3><p>เพื่อเป็นเวทีแลกเปลี่ยนองค์ความรู้และประสบการณ์ด้านโครงงานวิศวกรรมเกษตรระหว่างนักศึกษาและคณาจารย์</p></article>
+        <article class="card"><span class="card__no">03</span><h3>ทักษะเชิงปฏิบัติ</h3><p>เพื่อเสริมสร้างทักษะการแก้ปัญหาเชิงวิศวกรรมผ่านการแข่งขันทักษะเชิงปฏิบัติ</p></article>
+        <article class="card"><span class="card__no">04</span><h3>เครือข่ายความร่วมมือ</h3><p>เพื่อสร้างและขยายเครือข่ายความร่วมมือทางวิชาการด้านวิศวกรรมเกษตรในระดับชาติ</p></article>
+        <article class="card"><span class="card__no">05</span><h3>ภาพลักษณ์สถาบัน</h3><p>เพื่อส่งเสริมภาพลักษณ์และความเข้มแข็งด้านวิชาการของคณะวิศวกรรมศาสตร์และสถาบันฯ</p></article>
+        <article class="card card--dark"><span class="card__no">→</span><h3>พบกันที่ สจล.</h3><p>17–19 กุมภาพันธ์ พ.ศ. 2570 ณ คณะวิศวกรรมศาสตร์ สถาบันเทคโนโลยีพระจอมเกล้าเจ้าคุณทหารลาดกระบัง</p><a href="#schedule" class="link">ดูกำหนดการ →</a></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== (03) Schedule ===== -->
+  <section class="section" id="schedule">
+    <div class="container">
+      <p class="kicker">(03) กำหนดการ</p>
+      <h2 class="h2">สามวัน<br>เต็มไปด้วยกิจกรรม</h2>
+
+      <div class="tabs" role="tablist">
+        <button class="tab is-active" data-day="d1" role="tab">พุธ 17 ก.พ.<small>วันเตรียมงาน</small></button>
+        <button class="tab" data-day="d2" role="tab">พฤหัสบดี 18 ก.พ.<small>นำเสนอผลงาน</small></button>
+        <button class="tab" data-day="d3" role="tab">ศุกร์ 19 ก.พ.<small>แข่งขันทักษะ · ปิดงาน</small></button>
+      </div>
+
+      <!-- Day 1 -->
+      <div class="day is-active" id="d1">
+        <h3 class="day__title">วันพุธ ที่ 17 กุมภาพันธ์ พ.ศ. 2570</h3>
+        <ol class="timeline">
+          <li><time>08:00 – 20:00 น.</time>
+            <div>
+              <h4>การจัดเตรียมสถานที่และสิ่งอำนวยความสะดวก</h4>
+              <p>ดำเนินการจัดผังพื้นที่ ดูแลความเรียบร้อยของสถานที่จัดงาน ติดตั้งป้ายประชาสัมพันธ์ ตลอดจนทดสอบระบบแสง สี เสียง ระบบเครือข่าย และอุปกรณ์โสตทัศนูปกรณ์ให้อยู่ในสภาพพร้อมใช้งาน</p>
+              <h4>การจัดเตรียมวัสดุอุปกรณ์และเอกสารประกอบ</h4>
+              <p>ตรวจสอบความครบถ้วนของเอกสารประกอบการอบรม/กิจกรรม วัสดุอุปกรณ์ รวมถึงของที่ระลึกและชุดลงทะเบียนสำหรับผู้เข้าร่วมโครงการ</p>
+              <h4>การซักซ้อมการดำเนินกิจกรรม</h4>
+              <p>ดำเนินการซักซ้อมลำดับขั้นตอน พิธีการ และบทบาทหน้าที่ของฝ่ายต่าง ๆ ตามกำหนดการจริง (Run-through) เพื่อลดข้อผิดพลาดที่อาจเกิดขึ้น</p>
+              <h4>การประชุมสรุปความพร้อมขั้นสุดท้าย</h4>
+              <p>จัดประชุมคณะกรรมการดำเนินงาน (คณาจารย์ บุคลากร และตัวแทนนักศึกษา) เพื่อทบทวนแผนการปฏิบัติงาน ซักซ้อมแผนสำรองกรณีเกิดเหตุขัดข้อง และยืนยันความพร้อมในทุกภาคส่วน</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+
+      <!-- Day 2 -->
+      <div class="day" id="d2">
+        <h3 class="day__title">วันพฤหัสบดี ที่ 18 กุมภาพันธ์ พ.ศ. 2570</h3>
+        <ol class="timeline">
+          <li><time>08:00 – 09:00 น.</time><div><h4>การลงทะเบียน</h4><p>ผู้เข้าร่วมการประชุมฯ ลงทะเบียน ณ บริเวณหน้าหอประชุมใหญ่ สจล.</p><p>ผู้นำเสนอผลงานดำเนินการส่งไฟล์ข้อมูลการนำเสนอ (Oral Presentation) และติดตั้งโปสเตอร์ผลงานวิชาการ (Poster Presentation) ณ จุดที่กำหนด</p></div></li>
+          <li class="is-key"><time>09:00 – 10:00 น.</time><div><h4>พิธีเปิดโครงการจัดประชุมวิชาการโครงงานวิศวกรรมเกษตรแห่งชาติ ครั้งที่ 33</h4><p>พิธีกรกล่าวต้อนรับผู้เข้าร่วมการประชุมฯ แนะนำกำหนดการ และชี้แจงรายละเอียดการดำเนินงาน</p><p>หัวหน้าภาควิชาวิศวกรรมระบบชีวภาพและเกษตร กล่าวรายงานวัตถุประสงค์ของการจัดงาน</p></div></li>
+          <li class="is-key"><time>10:00 – 10:10 น.</time><div><h4>คณบดีคณะวิศวกรรมศาสตร์ กล่าวเปิดการประชุมอย่างเป็นทางการ</h4></div></li>
+          <li><time>10:10 – 11:40 น.</time>
+            <div>
+              <h4>การนำเสนอภาคบรรยาย (Oral session) เรื่องที่ 1 – 6</h4>
+              <p><span class="tag">Poster session</span> ภาคนิทัศน์ เรื่องที่ 1 – 28</p>
+              <ul class="slots">
+                <li><b>10:10 – 10:25</b> เรื่องที่ 1</li><li><b>10:25 – 10:40</b> เรื่องที่ 2</li>
+                <li><b>10:40 – 10:55</b> เรื่องที่ 3</li><li><b>10:55 – 11:10</b> เรื่องที่ 4</li>
+                <li><b>11:10 – 11:25</b> เรื่องที่ 5</li><li><b>11:25 – 11:40</b> เรื่องที่ 6</li>
+              </ul>
+            </div>
+          </li>
+          <li class="is-break"><time>11:40 – 13:00 น.</time><div><h4>รับประทานอาหารกลางวัน</h4></div></li>
+          <li><time>13:00 – 15:00 น.</time>
+            <div>
+              <h4>การนำเสนอภาคบรรยาย (Oral session) เรื่องที่ 7 – 14</h4>
+              <p><span class="tag">Poster session</span> ภาคนิทัศน์ เรื่องที่ 1 – 28</p>
+              <ul class="slots">
+                <li><b>13:00 – 13:15</b> เรื่องที่ 7</li><li><b>13:15 – 13:30</b> เรื่องที่ 8</li>
+                <li><b>13:30 – 13:45</b> เรื่องที่ 9</li><li><b>13:45 – 14:00</b> เรื่องที่ 10</li>
+                <li><b>14:00 – 14:15</b> เรื่องที่ 11</li><li><b>14:15 – 14:30</b> เรื่องที่ 12</li>
+                <li><b>14:30 – 14:45</b> เรื่องที่ 13</li><li><b>14:45 – 15:00</b> เรื่องที่ 14</li>
+              </ul>
+            </div>
+          </li>
+          <li><time>15:00 – 16:00 น.</time><div><h4>ชี้แจงกติกาการแข่งขันทักษะ</h4><p>เชิญผู้เข้าร่วมแข่งขันทักษะ รับฟังอธิบายกติกาการแข่งขันทักษะทางวิศวกรรมเกษตร ณ ภาควิชาวิศวกรรมระบบชีวภาพและเกษตร อาคารปฏิบัติการรวมวิศวกรรมศาสตร์ 1 (รหัสอาคาร EN-14)</p></div></li>
+          <li><time>15:00 – 17:00 น.</time><div><h4>ประชุมคณะกรรมการตัดสิน และผู้แทนสถาบันเครือข่าย</h4><p>เรียนเชิญคณะกรรมการตัดสินดำเนินการรวบรวมและประมวลผลคะแนนการนำเสนอผลงาน</p><p>ประชุมหารือร่วมกันระหว่างผู้แทนจากทุกสถาบันเครือข่าย เพื่อพิจารณาคัดเลือกและกำหนดเจ้าภาพในการจัดงานครั้งถัดไป ประจำปี พ.ศ. 2571</p></div></li>
+          <li class="is-break"><time>17:00 – 18:00 น.</time><div><h4>พักผ่อนตามอัธยาศัย</h4></div></li>
+          <li class="is-key"><time>18:00 – 22:00 น.</time>
+            <div>
+              <h4>พิธีส่งมอบการเป็นเจ้าภาพครั้งถัดไป &amp; งานเลี้ยงสานสัมพันธ์</h4>
+              <ul class="bullets">
+                <li>พิธีกรกล่าวต้อนรับผู้เข้าร่วมการประชุมฯ และดำเนินรายการกิจกรรมสานสัมพันธ์</li>
+                <li>คณาจารย์ นิสิต และนักศึกษาจากทุกสถาบันเครือข่าย ร่วมรับประทานอาหารเย็น (รูปแบบโต๊ะจีน) ณ หอประชุมใหญ่ สจล.</li>
+                <li>กิจกรรมนักศึกษาและรับชมการแสดงชุดพิเศษเพื่อเป็นการต้อนรับจากเจ้าภาพ (สจล.)</li>
+                <li>ดำเนินการส่งมอบธง/สัญลักษณ์เจ้าภาพการจัดประชุมวิชาการโครงงานวิศวกรรมเกษตรแห่งชาติ ครั้งที่ 34 (ประจำปี พ.ศ. 2571) ให้แก่ผู้แทนสถาบันฯ เจ้าภาพในครั้งถัดไป</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+      </div>
+
+      <!-- Day 3 -->
+      <div class="day" id="d3">
+        <h3 class="day__title">วันศุกร์ ที่ 19 กุมภาพันธ์ พ.ศ. 2570</h3>
+        <ol class="timeline">
+          <li><time>08:00 – 09:00 น.</time><div><h4>การลงทะเบียน</h4><p>ผู้เข้าร่วมการประชุมฯ ลงทะเบียน ณ ภาควิชาวิศวกรรมระบบชีวภาพและเกษตร คณะวิศวกรรมศาสตร์ การแข่งขันทักษะทางวิศวกรรมเกษตร ณ จุดที่กำหนด</p></div></li>
+          <li><time>09:00 – 09:30 น.</time><div><h4>ชี้แจงกติกาและเกณฑ์การให้คะแนน</h4><p>พิธีกรกล่าวต้อนรับผู้เข้าร่วมการประชุมฯ แนะนำกติกา และชี้แจงรายละเอียด เกณฑ์การให้คะแนนการดำเนินงาน</p></div></li>
+          <li class="is-key"><time>09:30 – 12:00 น.</time><div><h4>การแข่งขันทักษะทางวิศวกรรมเกษตร รอบที่ 1</h4></div></li>
+          <li class="is-break"><time>12:00 – 13:00 น.</time><div><h4>รับประทานอาหารกลางวัน</h4></div></li>
+          <li class="is-key"><time>13:00 – 15:00 น.</time><div><h4>การแข่งขันทักษะทางวิศวกรรมเกษตร รอบที่ 2</h4></div></li>
+          <li class="is-key"><time>15:00 – 16:00 น.</time>
+            <div>
+              <h4>พิธีปิดโครงการจัดประชุมวิชาการโครงงานวิศวกรรมเกษตรแห่งชาติ ครั้งที่ 33</h4>
+              <ul class="bullets">
+                <li><b>พิธีประกาศผลและมอบรางวัล:</b> ประกาศผลการประกวดโครงงานวิศวกรรมเกษตรดีเด่นในแต่ละประเภท พร้อมมอบเกียรติบัตร โล่รางวัลแก่ผู้ได้รับรางวัล ตลอดจนมอบของที่ระลึกเพื่อแสดงความขอบคุณแก่คณะกรรมการผู้ทรงคุณวุฒิและผู้สนับสนุนการจัดงาน</li>
+                <li><b>พิธีปิดโครงการ:</b> ประธานในพิธีกล่าวสรุปผลสำเร็จของการจัดงาน ขอบคุณคณะฯ ทำงานและสถาบันเครือข่ายที่เข้าร่วม พร้อมทั้งกล่าวรายงานปิดโครงการอย่างเป็นทางการ</li>
+                <li><b>การบันทึกภาพร่วมกัน:</b> คณาจารย์ บุคลากร นิสิต นักศึกษา และผู้เข้าร่วมการประชุมฯ จากทุกสถาบันร่วมบันทึกภาพหมู่เป็นที่ระลึกก่อนเดินทางกลับ</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+      </div>
+
+      <p class="note">หมายเหตุ กำหนดการอาจเปลี่ยนแปลงได้ตามความเหมาะสม</p>
+    </div>
+  </section>
+
+  <!-- ===== (04) Venue ===== -->
+  <section class="section section--dark" id="venue">
+    <div class="container">
+      <p class="kicker kicker--lime">(04) สถานที่ดำเนินโครงการ</p>
+      <h2 class="h2">สี่จุดหมาย<br>ภายในสถาบันฯ</h2>
+      <div class="venues">
+        <article class="venue">
+          <div class="venue__map"><iframe loading="lazy" title="แผนที่ KMITL Lifelong Learning Center" src="https://maps.google.com/maps?q=KMITL%20Lifelong%20Learning%20Center&amp;z=16&amp;output=embed"></iframe></div>
+          <div class="venue__body">
+            <span class="badge">18 ก.พ. 2570</span>
+            <h3>สำนักการเรียนรู้ตลอดชีวิตพระจอมเกล้าเจ้าคุณทหารลาดกระบัง</h3>
+            <p class="muted">KMITL Lifelong Learning Center</p>
+            <ul class="bullets"><li>พิธีเปิด</li><li>การนำเสนอภาคบรรยาย (Oral session)</li><li>ภาคนิทัศน์ (Poster session)</li><li>ประชุมคณะกรรมการตัดสินดำเนินการรวบรวมและประมวลผลคะแนนการนำเสนอผลงาน</li></ul>
+            <a class="link" href="https://maps.app.goo.gl/igZkJUx8yDSdNEHF7" target="_blank" rel="noopener">เปิดใน Google Maps →</a>
+          </div>
+        </article>
+        <article class="venue">
+          <div class="venue__map"><iframe loading="lazy" title="แผนที่หอประชุมใหญ่ คณะวิศวกรรมศาสตร์ สจล." src="https://maps.google.com/maps?q=%E0%B8%AB%E0%B8%AD%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%8A%E0%B8%B8%E0%B8%A1%E0%B9%83%E0%B8%AB%E0%B8%8D%E0%B9%88%20%E0%B8%84%E0%B8%93%E0%B8%B0%E0%B8%A7%E0%B8%B4%E0%B8%A8%E0%B8%A7%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%A8%E0%B8%B2%E0%B8%AA%E0%B8%95%E0%B8%A3%E0%B9%8C%20KMITL&amp;z=16&amp;output=embed"></iframe></div>
+          <div class="venue__body">
+            <span class="badge">18 ก.พ. 2570 · ค่ำ</span>
+            <h3>หอประชุมใหญ่ คณะวิศวกรรมศาสตร์</h3>
+            <p class="muted">สถาบันเทคโนโลยีพระจอมเกล้าเจ้าคุณทหารลาดกระบัง</p>
+            <ul class="bullets"><li>พิธีส่งมอบเจ้าภาพ</li><li>งานเลี้ยงรับประทานอาหารเย็น (ชุดโต๊ะจีน)</li></ul>
+            <a class="link" href="https://maps.app.goo.gl/oKKH6Y6bpnKms9EX9" target="_blank" rel="noopener">เปิดใน Google Maps →</a>
+          </div>
+        </article>
+        <article class="venue">
+          <div class="venue__map"><iframe loading="lazy" title="แผนที่ภาควิชาวิศวกรรมเกษตร สจล." src="https://maps.google.com/maps?q=%E0%B8%A0%E0%B8%B2%E0%B8%84%E0%B8%A7%E0%B8%B4%E0%B8%8A%E0%B8%B2%E0%B8%A7%E0%B8%B4%E0%B8%A8%E0%B8%A7%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B9%80%E0%B8%81%E0%B8%A9%E0%B8%95%E0%B8%A3%20KMITL&amp;z=16&amp;output=embed"></iframe></div>
+          <div class="venue__body">
+            <span class="badge">19 ก.พ. 2570</span>
+            <h3>ภาควิชาวิศวกรรมระบบชีวภาพและเกษตร</h3>
+            <p class="muted">คณะวิศวกรรมศาสตร์ สจล. · อาคาร EN-14</p>
+            <ul class="bullets"><li>การแข่งขันทักษะทางวิศวกรรมเกษตร</li></ul>
+            <a class="link" href="https://maps.app.goo.gl/L1adgv49zDccXgnt6" target="_blank" rel="noopener">เปิดใน Google Maps →</a>
+          </div>
+        </article>
+        <article class="venue">
+          <div class="venue__map"><iframe loading="lazy" title="แผนที่อาคารเรียนรวม 12 ชั้น คณะวิศวกรรมศาสตร์ สจล." src="https://maps.google.com/maps?q=%E0%B8%84%E0%B8%93%E0%B8%B0%E0%B8%A7%E0%B8%B4%E0%B8%A8%E0%B8%A7%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%A8%E0%B8%B2%E0%B8%AA%E0%B8%95%E0%B8%A3%E0%B9%8C%20%E0%B8%AA%E0%B8%96%E0%B8%B2%E0%B8%9A%E0%B8%B1%E0%B8%99%E0%B9%80%E0%B8%97%E0%B8%84%E0%B9%82%E0%B8%99%E0%B9%82%E0%B8%A5%E0%B8%A2%E0%B8%B5%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B9%80%E0%B8%81%E0%B8%A5%E0%B9%89%E0%B8%B2%E0%B9%80%E0%B8%88%E0%B9%89%E0%B8%B2%E0%B8%84%E0%B8%B8%E0%B8%93%E0%B8%97%E0%B8%AB%E0%B8%B2%E0%B8%A3%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%9A%E0%B8%B1%E0%B8%87&amp;z=16&amp;output=embed"></iframe></div>
+          <div class="venue__body">
+            <span class="badge">19 ก.พ. 2570 · บ่าย</span>
+            <h3>อาคารเรียนรวมคณะวิศวกรรมศาสตร์ (12 ชั้น) ห้อง Slope 3</h3>
+            <p class="muted">อาคาร EN-12</p>
+            <ul class="bullets"><li>ประกาศผลการประกวดโครงงานวิศวกรรมเกษตรดีเด่นในแต่ละประเภท พร้อมมอบเกียรติบัตร โล่รางวัลแก่ผู้ได้รับรางวัล ตลอดจนมอบของที่ระลึก</li><li>พิธีปิดโครงการ</li></ul>
+            <a class="link" href="https://maps.app.goo.gl/go4PzSPLvmovFQhk8" target="_blank" rel="noopener">เปิดใน Google Maps →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== (05) Campus map ===== -->
+  <section class="section" id="map">
+    <div class="container split split--center">
+      <div>
+        <p class="kicker">(05) แผนผังคณะวิศวกรรมศาสตร์</p>
+        <h2 class="h2">Guide Map</h2>
+        <p class="prose">อาคารสำคัญของงาน</p>
+        <ul class="legend">
+          <li><b>EN-14</b> อาคารปฏิบัติการรวมวิศวกรรมศาสตร์ 1 (CCA) — ภาควิชาวิศวกรรมระบบชีวภาพและเกษตร</li>
+          <li><b>EN-12</b> อาคารเรียนรวม 12 ชั้น (E-12) — ห้อง Slope 3</li>
+          <li><b>ADU</b> หอประชุมใหญ่ คณะวิศวกรรมศาสตร์</li>
+          <li><b>EN-15</b> อาคารโรงฝึกวิศวกรรมเกษตร</li>
+        </ul>
+        <a class="btn btn--dark" href="images/campus-map.png" target="_blank">ดูแผนผังขนาดเต็ม →</a>
+      </div>
+      <a href="images/campus-map.png" target="_blank" class="mapimg">
+        <img src="images/campus-map.png" alt="แผนผังอาคารคณะวิศวกรรมศาสตร์ สถาบันเทคโนโลยีพระจอมเกล้าเจ้าคุณทหารลาดกระบัง" loading="lazy">
+      </a>
+    </div>
+  </section>
+
+  <!-- ===== CTA ===== -->
+  <section class="cta">
+    <div class="container cta__inner">
+      <h2>พบกันที่ สจล.<br><span class="hl">17–19 ก.พ. 2570</span></h2>
+      <a href="#schedule" class="btn btn--lime">ดูกำหนดการอีกครั้ง →</a>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div>
+        <a href="#top" class="logo logo--footer"><img src="images/bae_logo.png" alt="Biosystems &amp; Agricultural Engineering, KMITL"></a>
+        <p class="muted">AgriTech in Action:<br>วิศวกรรมเกษตรสู่การใช้งานจริง</p>
+      </div>
+      <div>
+        <h5>เจ้าภาพ · KMITL</h5>
+        <img class="footer__host-logo" src="images/Main%20Logo%20KMITL_Eng%20Orange.png" alt="ตราสถาบันเทคโนโลยีพระจอมเกล้าเจ้าคุณทหารลาดกระบัง" loading="lazy">
+        <p>ภาควิชาวิศวกรรมระบบชีวภาพและเกษตร<br>คณะวิศวกรรมศาสตร์<br>สถาบันเทคโนโลยีพระจอมเกล้าเจ้าคุณทหารลาดกระบัง<br>ซอยฉลองกรุง 1 แขวงลาดกระบัง เขตลาดกระบัง กรุงเทพมหานคร</p>
+      </div>
+      <div>
+        <h5>เมนู</h5>
+        <a href="#about">เกี่ยวกับงาน</a><a href="#objectives">วัตถุประสงค์</a><a href="#schedule">กำหนดการ</a><a href="#venue">สถานที่</a><a href="#map">แผนที่</a>
+      </div>
+      <div>
+        <h5>แผนที่</h5>
+        <a href="https://maps.app.goo.gl/igZkJUx8yDSdNEHF7" target="_blank" rel="noopener">KMITL Lifelong Learning Center</a>
+        <a href="https://maps.app.goo.gl/oKKH6Y6bpnKms9EX9" target="_blank" rel="noopener">หอประชุมใหญ่ คณะวิศวฯ</a>
+        <a href="https://maps.app.goo.gl/L1adgv49zDccXgnt6" target="_blank" rel="noopener">ภาควิชาวิศวกรรมเกษตร</a>
+        <a href="https://maps.app.goo.gl/go4PzSPLvmovFQhk8" target="_blank" rel="noopener">อาคารเรียนรวม 12 ชั้น</a>
+      </div>
+    </div>
+    <div class="container footer__bottom">© 2027 The 33rd National Agricultural Engineering Project Conference · KMITL</div>
+  </footer>
+
+  <script>
+    // Add the registration URL here when registration opens; both buttons update together.
+    const registrationUrl = '';
+    if (registrationUrl) {
+      document.querySelectorAll('[data-registration-link]').forEach(link => {
+        link.href = registrationUrl;
+        link.removeAttribute('aria-disabled');
+        link.textContent = 'ลงทะเบียนเข้าร่วมงาน →';
+      });
+    }
+    // Schedule tabs
+    document.querySelectorAll('.tab').forEach(t => t.addEventListener('click', () => {
+      document.querySelectorAll('.tab, .day').forEach(el => el.classList.remove('is-active'));
+      t.classList.add('is-active');
+      document.getElementById(t.dataset.day).classList.add('is-active');
+    }));
+    // Close mobile menu after picking a link
+    document.querySelectorAll('.nav__links a').forEach(a => a.addEventListener('click', () => document.getElementById('nav-toggle').checked = false));
+    // Countdown to opening day (18 Feb 2027, 08:00 Bangkok)
+    const target = new Date('2027-02-18T08:00:00+07:00'), cd = document.getElementById('countdown');
+    const tick = () => {
+      let s = Math.max(0, Math.floor((target - Date.now()) / 1000));
+      const v = { d: Math.floor(s / 86400), h: Math.floor(s / 3600) % 24, m: Math.floor(s / 60) % 60, s: s % 60 };
+      for (const k in v) cd.querySelector(`[data-u="${k}"]`).textContent = String(v[k]).padStart(2, '0');
+    };
+    tick(); setInterval(tick, 1000);
+  </script>
+</body>
+</html>
