@@ -269,24 +269,72 @@
 
   <!-- ===== (05) Campus map ===== -->
   <section class="section" id="map">
-    <div class="container split split--center">
+    <div class="container split map-guide">
       <div>
         <p class="kicker">(05) แผนผังคณะวิศวกรรมศาสตร์</p>
         <h2 class="h2">Guide Map</h2>
-        <p class="prose">อาคารสำคัญของงาน</p>
-        <ul class="legend">
-          <li><b>EN-14</b> อาคารปฏิบัติการรวมวิศวกรรมศาสตร์ 1 (CCA) — ภาควิชาวิศวกรรมระบบชีวภาพและเกษตร</li>
-          <li><b>EN-12</b> อาคารเรียนรวม 12 ชั้น (E-12) — ห้อง Slope 3</li>
-          <li><b>ADU</b> หอประชุมใหญ่ คณะวิศวกรรมศาสตร์</li>
-          <li><b>EN-15</b> อาคารโรงฝึกวิศวกรรมเกษตร</li>
-        </ul>
-        <a class="btn btn--dark" href="images/campus-map.png" target="_blank">ดูแผนผังขนาดเต็ม →</a>
+        <p>ไปที่ไหน ทำกิจกรรมอะไร<br>เทียบหมายเลขกับหมุดบนแผนที่ แล้วกดนำทางได้เลย</p>
+        <ol class="map-stops">
+          <li>
+            <span class="map-stop__number">1</span>
+            <div><h3>พิธีเปิด / นำเสนอผลงาน</h3>
+              <p>สำนักการเรียนรู้ตลอดชีวิตฯ (KMITL Lifelong Learning Center)</p>
+              <p class="map-stop__time">18 ก.พ. 2570 · พิธีเปิด 09:00 น. · นำเสนอ 10:10–15:00 น.</p>
+              <p class="map-stop__note">จุดนี้ยังไม่ระบุตำแหน่งบนแผนผัง โปรดใช้ Google Maps</p>
+              <a class="link" href="https://maps.app.goo.gl/igZkJUx8yDSdNEHF7" target="_blank" rel="noopener" aria-label="นำทางไปสำนักการเรียนรู้ตลอดชีวิตฯ ใน Google Maps">นำทางไปจุดนี้ ↗</a>
+            </div>
+          </li>
+          <li>
+            <span class="map-stop__number">2</span>
+            <div><h3>งานเลี้ยง / ส่งมอบเจ้าภาพ</h3>
+              <p><strong>ADU</strong> · หอประชุมใหญ่ คณะวิศวกรรมศาสตร์</p>
+              <p class="map-stop__time">18 ก.พ. 2570 · 18:00–22:00 น.</p>
+              <a class="link" href="https://maps.app.goo.gl/oKKH6Y6bpnKms9EX9" target="_blank" rel="noopener" aria-label="นำทางไปหอประชุม ADU ใน Google Maps">นำทางไปจุดนี้ ↗</a>
+            </div>
+          </li>
+          <li>
+            <span class="map-stop__number">3</span>
+            <div><h3>ลงทะเบียน / แข่งขันทักษะ</h3>
+              <p><strong>EN-14</strong> · ภาควิชาวิศวกรรมระบบชีวภาพและเกษตร (CCA)</p>
+              <p class="map-stop__time">19 ก.พ. 2570 · ลงทะเบียน 08:00 น. · แข่งขัน 09:30–15:00 น.</p>
+              <p class="map-stop__note">ชี้แจงกติกาล่วงหน้า 18 ก.พ. · 15:00–16:00 น.</p>
+              <a class="link" href="https://maps.app.goo.gl/L1adgv49zDccXgnt6" target="_blank" rel="noopener" aria-label="นำทางไปภาควิชาวิศวกรรมระบบชีวภาพและเกษตร EN-14 ใน Google Maps">นำทางไปจุดนี้ ↗</a>
+            </div>
+          </li>
+          <li>
+            <span class="map-stop__number">4</span>
+            <div><h3>รับรางวัล / พิธีปิด</h3>
+              <p><strong>EN-12</strong> · อาคารเรียนรวม 12 ชั้น ห้อง Slope 3</p>
+              <p class="map-stop__time">19 ก.พ. 2570 · 15:00–16:00 น.</p>
+              <a class="link" href="https://maps.app.goo.gl/go4PzSPLvmovFQhk8" target="_blank" rel="noopener" aria-label="นำทางไปอาคารเรียนรวม EN-12 ใน Google Maps">นำทางไปจุดนี้ ↗</a>
+            </div>
+          </li>
+        </ol>
+        <p class="note">อาคารประกอบ: EN-15 โรงฝึกวิศวกรรมเกษตร<br>เวลาอาจเปลี่ยนแปลงได้ตามกำหนดการของผู้จัดงาน</p>
+        <button class="btn btn--dark" type="button" data-open-map>ดูแผนผังขนาดเต็ม →</button>
       </div>
-      <a href="images/campus-map.png" target="_blank" class="mapimg">
-        <img src="images/campus-map.png" alt="แผนผังอาคารคณะวิศวกรรมศาสตร์ สถาบันเทคโนโลยีพระจอมเกล้าเจ้าคุณทหารลาดกระบัง" loading="lazy">
-      </a>
+      <button type="button" class="mapimg" data-open-map aria-label="เปิดแผนผังขนาดใหญ่: หมุด 2 หอประชุม ADU, หมุด 3 อาคาร EN-14, หมุด 4 อาคาร EN-12">
+        <span class="mapimg__canvas">
+          <img src="images/campus-map.png" alt="แผนผังอาคารคณะวิศวกรรมศาสตร์ สถาบันเทคโนโลยีพระจอมเกล้าเจ้าคุณทหารลาดกระบัง พร้อมกรอบระบุอาคารสำคัญของงาน" loading="lazy">
+          <svg class="mapimg__highlights" viewBox="0 0 1429 1429" aria-hidden="true">
+            <rect x="165" y="355" width="155" height="124" rx="6" />
+            <rect x="202" y="546" width="253" height="63" rx="6" />
+            <rect x="944" y="417" width="84" height="79" rx="6" />
+          </svg>
+          <span class="map-pin map-pin--2" aria-hidden="true">2</span>
+          <span class="map-pin map-pin--3" aria-hidden="true">3</span>
+          <span class="map-pin map-pin--4" aria-hidden="true">4</span>
+        </span>
+      </button>
     </div>
   </section>
+  <dialog class="map-dialog" aria-labelledby="map-dialog-title">
+    <div class="map-dialog__header">
+      <h2 id="map-dialog-title">Guide Map · อาคารสำคัญของงาน</h2>
+      <form method="dialog"><button class="btn" aria-label="ปิดแผนผัง">ปิด ×</button></form>
+    </div>
+    <div class="map-dialog__content"></div>
+  </dialog>
 
   <!-- ===== CTA ===== -->
   <section class="cta">
@@ -324,6 +372,16 @@
   </footer>
 
   <script>
+    // Reuse the same annotated map in the enlarged view.
+    const mapDialog = document.querySelector('.map-dialog');
+    mapDialog.querySelector('.map-dialog__content').append(document.querySelector('.mapimg__canvas').cloneNode(true));
+    mapDialog.querySelector('.map-dialog__content').append(document.querySelector('.map-stops').cloneNode(true));
+    document.querySelectorAll('[data-open-map]').forEach(button => {
+      button.addEventListener('click', () => mapDialog.showModal());
+    });
+    mapDialog.addEventListener('click', event => {
+      if (event.target === mapDialog) mapDialog.close();
+    });
     // Add the registration URL here when registration opens; both buttons update together.
     const registrationUrl = '';
     if (registrationUrl) {
