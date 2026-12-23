@@ -21,6 +21,9 @@ a { color: inherit; text-decoration: none; }
 .container { width: min(1200px, 92%); margin-inline: auto; }
 .hl { color: var(--lime); }
 .muted { color: var(--muted); }
+.eyebrow sup {
+  text-transform: lowercase;
+}
 
 /* ===== Buttons ===== */
 .btn {
