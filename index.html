@@ -125,7 +125,7 @@
 
         <div class="register__cta">
           <a class="btn btn--lime" data-registration-link role="link" aria-disabled="true">ลงทะเบียน · เร็ว ๆ นี้</a>
-          <p>แบบลงทะเบียนและรายละเอียดเพิ่มเติมจะแจ้งผ่านหน้านี้</p>
+          <p>แบบลงทะเบียนจะเปิดในแท็บใหม่</p>
         </div>
       </div>
     </div>
@@ -434,11 +434,14 @@
       if (event.target === mapDialog) mapDialog.close();
     });
     // Add the registration URL here when registration opens; both buttons update together.
-    const registrationUrl = '';
+    const registrationUrl = 'https://script.google.com/a/macros/kmitl.ac.th/s/AKfycbx-HZHRmrsrT3qhX8iNRMEPfGPQ0U3VL6se8uWLSRzLUoRcnZ5Ch8KX_aL2DIBzdIOrLg/exec';
     if (registrationUrl) {
       document.querySelectorAll('[data-registration-link]').forEach(link => {
         link.href = registrationUrl;
+        link.target = '_blank';
+        link.rel = 'noopener';
         link.removeAttribute('aria-disabled');
+        link.removeAttribute('role');
         link.textContent = 'ลงทะเบียนเข้าร่วมงาน →';
       });
     }
