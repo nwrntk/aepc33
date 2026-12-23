@@ -102,14 +102,6 @@ a { color: inherit; text-decoration: none; }
 .countdown b { display: block; font: 700 2rem var(--display); color: var(--lime); }
 .countdown span { font-size: .8rem; opacity: .7; }
 
-/* ===== Stats ===== */
-.stats { background: var(--ink); color: #fff; padding-bottom: 3rem; }
-.stats__grid { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid rgba(255,255,255,.12); }
-.stat { padding: 2rem 1.5rem 0 0; }
-.stat + .stat { padding-left: 1.5rem; border-left: 1px solid rgba(255,255,255,.12); }
-.stat b { display: block; font: 700 clamp(2rem, 4vw, 3rem) var(--display); }
-.stat span { opacity: .7; font-size: .92rem; }
-
 /* ===== Marquee ===== */
 .marquee { background: var(--lime); overflow: hidden; padding: 1rem 0; }
 .marquee__track { display: flex; gap: 2rem; width: max-content; animation: scroll 30s linear infinite; }
@@ -264,8 +256,6 @@ a { color: inherit; text-decoration: none; }
 @media (max-width: 600px) {
   .section { padding: 2.5rem 0; }
   .hero { padding: 1.5rem 0; }
-  .stats__grid { grid-template-columns: 1fr; }
-  .stat + .stat { padding-left: 0; border-left: 0; }
   .cards, .footer__grid { grid-template-columns: 1fr; }
   .day { padding: 1.4rem; }
   .timeline > li { grid-template-columns: 1fr; gap: .4rem; }
