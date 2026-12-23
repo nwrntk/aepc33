@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Anuphan:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=20261222-wide-hero">
+  <link rel="stylesheet" href="style.css?v=20261223-register">
 </head>
 <body>
 
@@ -24,6 +24,7 @@
       <input type="checkbox" id="nav-toggle" class="nav__toggle" aria-label="เปิดเมนู">
       <label for="nav-toggle" class="nav__burger"><span></span></label>
       <nav class="nav__links">
+        <a href="#register">ลงทะเบียน</a>
         <a href="#about">เกี่ยวกับงาน</a>
         <a href="#objectives">วัตถุประสงค์</a>
         <a href="#schedule">กำหนดการ</a>
@@ -79,6 +80,56 @@
       <span>Oral Session</span><i>✦</i><span>Poster Session</span><i>✦</i><span>Skill Competition</span><i>✦</i><span>Awards Ceremony</span><i>✦</i><span>Networking Dinner</span><i>✦</i><span>Capstone · OBE</span><i>✦</i>
     </div>
   </div>
+
+  <!-- ===== Registration deadlines ===== -->
+  <section class="section register" id="register">
+    <div class="container">
+      <div class="register__panel">
+        <div class="register__head">
+          <div>
+            <p class="kicker kicker--lime">กำหนดการลงทะเบียน · สำหรับมหาวิทยาลัยที่เข้าร่วม</p>
+            <h2 class="h2">ขั้นตอนการลงทะเบียน<br><span class="hl">มกราคม 2570</span></h2>
+          </div>
+          <div class="quota" aria-label="จำนวนผลงานที่ส่งได้ต่อมหาวิทยาลัย">
+            <p class="quota__label">แต่ละมหาวิทยาลัยส่งได้</p>
+            <ul>
+              <li><b>1</b><span>Oral</span><small>นำเสนอ 18 ก.พ.</small></li>
+              <li><b>2</b><span>Poster</span><small>นำเสนอ 18 ก.พ.</small></li>
+              <li><b>1</b><span>ทีมแข่งทักษะ</span><small>แข่งขัน 19 ก.พ.</small></li>
+            </ul>
+          </div>
+        </div>
+
+        <ol class="steps">
+          <li class="step" data-due="2027-01-04">
+            <time class="step__date"><b>4</b> ม.ค. 2570</time>
+            <h3>ส่งหนังสือตอบรับ</h3>
+            <p>ยืนยันการเข้าร่วมพร้อมจำนวนผลงาน Oral 1 · Poster 2 · ทักษะ 1 ทีม</p>
+          </li>
+          <li class="step" data-due="2027-01-15">
+            <time class="step__date"><b>15</b> ม.ค. 2570</time>
+            <h3>ประชุมชี้แจง</h3>
+            <p>ประชุมชี้แจงรายละเอียดการจัดงานร่วมกับทุกมหาวิทยาลัย</p>
+          </li>
+          <li class="step" data-due="2027-01-18">
+            <time class="step__date"><b>18</b> ม.ค. 2570</time>
+            <h3>แจ้งรายชื่อและชำระเงิน</h3>
+            <p>แจ้งรายชื่อผู้เข้าร่วม ชื่อโครงงาน โอนเงิน และส่งสลิปการโอน</p>
+          </li>
+          <li class="step" data-due="2027-01-28">
+            <time class="step__date"><b>28</b> ม.ค. 2570</time>
+            <h3>ส่ง Abstract / บทความ</h3>
+            <p>ส่งบทคัดย่อและบทความฉบับสมบูรณ์ของโครงงาน</p>
+          </li>
+        </ol>
+
+        <div class="register__cta">
+          <a class="btn btn--lime" data-registration-link role="link" aria-disabled="true">ลงทะเบียน · เร็ว ๆ นี้</a>
+          <p>แบบลงทะเบียนและรายละเอียดเพิ่มเติมจะแจ้งผ่านหน้านี้</p>
+        </div>
+      </div>
+    </div>
+  </section>
 
   <!-- ===== (01) About ===== -->
   <section class="section" id="about">
@@ -358,7 +409,7 @@
       </div>
       <div>
         <h5>เมนู</h5>
-        <a href="#about">เกี่ยวกับงาน</a><a href="#objectives">วัตถุประสงค์</a><a href="#schedule">กำหนดการ</a><a href="#venue">สถานที่</a><a href="#map">แผนที่</a>
+        <a href="#register">กำหนดการลงทะเบียน</a><a href="#about">เกี่ยวกับงาน</a><a href="#objectives">วัตถุประสงค์</a><a href="#schedule">กำหนดการ</a><a href="#venue">สถานที่</a><a href="#map">แผนที่</a>
       </div>
       <div>
         <h5>แผนที่</h5>
@@ -391,6 +442,13 @@
         link.textContent = 'ลงทะเบียนเข้าร่วมงาน →';
       });
     }
+    // Mark passed registration deadlines and the next one (open until the end of its day, Bangkok time).
+    let nextFound = false;
+    document.querySelectorAll('.step').forEach(el => {
+      const passed = new Date(el.dataset.due + 'T23:59:59+07:00') < Date.now();
+      el.classList.toggle('is-done', passed);
+      if (!passed && !nextFound) nextFound = el.classList.add('is-next') || true;
+    });
     // Schedule tabs
     document.querySelectorAll('.tab').forEach(t => t.addEventListener('click', () => {
       document.querySelectorAll('.tab, .day').forEach(el => el.classList.remove('is-active'));
